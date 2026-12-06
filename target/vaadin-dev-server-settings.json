@@ -1,0 +1,17 @@
+{
+  "frontendFolder": "D:/aethal_Health/frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "D:/aethal_Health/frontend/generated/jar-resources",
+  "staticOutput": "D:/aethal_Health/target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "D:\\aethal_Health\\target\\classes\\META-INF\\VAADIN\\config",
+  "frontendBundleOutput": "D:\\aethal_Health\\target\\classes\\META-INF\\VAADIN\\webapp",
+  "devBundleOutput": "D:/aethal_Health/target/dev-bundle/webapp",
+  "devBundleStatsOutput": "D:/aethal_Health/target/dev-bundle/config",
+  "jarResourcesFolder": "D:/aethal_Health/frontend/generated/jar-resources",
+  "themeName": "aethelhealth",
+  "clientServiceWorkerSource": "D:\\aethal_Health\\target\\sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}
